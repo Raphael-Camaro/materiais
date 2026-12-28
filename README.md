@@ -21,6 +21,7 @@ Cada material tem a própria pasta, com um README contando o que é e de qual v�
 
 | Data | Material | Vídeo | Download |
 |---|---|---|---|
+| 12/2026 | [Tutorial: a maquete 3D da sua empresa com o Claude Opus 5.6](videos/2026-12-opus-predio-3d) | [O Claude Opus 5.6 faz a maquete 3D da sua empresa?](https://youtu.be/Z7BCW5D9mXM) | [Baixar o tutorial](https://github.com/Raphael-Camaro/materiais/raw/main/videos/2026-12-opus-predio-3d/tutorial-maquete-3d-opus.zip) |
 | 12/2026 | [Checklist: agentes de IA externos e a administração do Copilot](videos/2026-12-muse-copilot) | [Os riscos de integrar o Muse com o Copilot](https://youtu.be/eN77Q3uhVNA) | [Baixar o PDF](https://github.com/Raphael-Camaro/materiais/raw/main/videos/2026-12-muse-copilot/checklist-administracao-copilot.pdf) |
 
 ## Agentes para importar
